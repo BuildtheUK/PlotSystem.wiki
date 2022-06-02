@@ -6,4 +6,5 @@
 - /plotsystem create world [name] [build|save] | uknet.plots.create.world
 
 **Selection Tool**
-- /plotsystem select | uknet.plots.select
+- Get Selection Tool: /plotsystem select | uknet.plots.select
+- Use Selection Tool: uknet.plots.select 
