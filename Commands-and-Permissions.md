@@ -8,3 +8,6 @@
 **Selection Tool**
 - Get Selection Tool: /plotsystem select | uknet.plots.select
 - Use Selection Tool: uknet.plots.select 
+
+**Utilities**
+- Set Location Alias: /plotsystem setalias [location] [alias] | uknet.plots.setalias
