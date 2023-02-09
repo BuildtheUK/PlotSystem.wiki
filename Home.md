@@ -10,5 +10,5 @@ Features of the Plotsystem include:
 - Global /tpll integration.
 - Navigation integration.
 
-The Plotsystem required the [Network plugin](github.com/BTEUK/Network) to function and must run on a Velocity proxy with the [Proxy plugin](github.com/BTEUK/Proxy) which allows chat and discord integration.
+The Plotsystem requires the [Network plugin](github.com/BTEUK/Network) to function and must run on a Velocity proxy with the [Proxy plugin](github.com/BTEUK/Proxy) which allows chat and discord integration.
 
