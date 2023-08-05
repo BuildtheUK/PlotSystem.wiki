@@ -12,5 +12,5 @@ Features of the Plotsystem include:
 
 The Plotsystem requires the [Network plugin](github.com/BTEUK/Network) to function and must run on a Velocity proxy with the [Proxy plugin](github.com/BTEUK/Proxy) which allows chat and discord integration.  
   
-**Note: **_Entities will be deleted on plot saving/deleting, they can therefore not be used when building. (Using entities is already discouraged within BTE, and generally only armour stands have been used in the past._
+**Note:** Entities will be deleted on plot saving/deleting, they can therefore not be used when building. (Using entities is already discouraged within BTE, and generally only armour stands have been used in the past.
 
